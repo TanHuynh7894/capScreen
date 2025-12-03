@@ -1,0 +1,165 @@
+# ============================================
+# GLOBAL
+# ============================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Env files
+.env
+.env.local
+*.secret
+*.key
+
+# Node Modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+out/
+tmp/
+temp/
+
+# ============================================
+# BACKEND (NestJS / Node)
+# ============================================
+/coverage/
+/logs/
+/.cache/
+/.eslintcache
+package-lock.json
+
+# TypeScript
+*.tsbuildinfo
+
+# PM2
+.pm2/
+
+# Upload folders
+uploads/
+public/uploads/
+
+# ============================================
+# ANGULAR FRONT-END
+# ============================================
+/.angular/
+/.angular/cache/
+/.angular/cache/*
+/.angular/*
+
+/src/environments/environment.ts
+/src/environments/environment.prod.ts
+
+# Angular build
+/www/
+/dist/
+/out-tsc/
+
+# ============================================
+# FLUTTER MOBILE APP
+# ============================================
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+
+# Build outputs
+build/
+ios/Flutter/*.last_build_id
+.flutter-plugins
+.flutter-plugins-dependencies
+Generated.xcconfig
+flutter_export_environment.sh
+
+# Android
+android/.gradle/
+android/.idea/
+android/local.properties
+android/key.properties
+*.keystore
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Runner/GeneratedPluginRegistrant.*
+
+# ============================================
+# ELECTRON + TYPESCRIPT
+# ============================================
+/out/
+/release/
+/forge.config.js
+
+# Electron Forge
+/.webpack/
+/.cache/
+
+# Screenshots tool output
+/screenshots/*
+/captures/*
+
+# ============================================
+# DOCKER
+# ============================================
+/docker-data/
+/docker-volume/
+/docker/*.log
+*.pid
+
+# ============================================
+# DATABASE / POSTGIS / QGIS
+# ============================================
+*.sqlite
+*.db
+*.pgsql
+*.sql~
+
+# QGIS temp
+.qgis2/
+.qgz~
+*.aux.xml
+
+# ============================================
+# PYTHON (nếu bạn chạy tool)
+# ============================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# ============================================
+# VSCODE / IDE
+# ============================================
+.vscode/
+.idea/
+*.iml
+
+# ============================================
+# WINDOWS / SYSTEM
+# ============================================
+$RECYCLE.BIN/
+ehthumbs.db
+*.lnk
+
+# ============================================
+# MISC
+# ============================================
+*.zip
+*.rar
+*.7z
+uploads/
+storage/
+cache/

@@ -1,0 +1,32 @@
+<!-- ui.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CapScreen Tool</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body class="ui-body">
+    <div class="panel">
+      <h2>CapScreen</h2>
+
+      <div class="row">
+        <label>Save folder:</label>
+        <div class="row-inline">
+          <span id="save-folder-label" class="folder-label">Not set</span>
+          <button id="choose-folder-btn">Browse...</button>
+        </div>
+      </div>
+
+      <div class="row btn-row">
+        <button id="start-btn" class="primary">Start</button>
+        <button id="done-btn" disabled>Done</button>
+        <button id="close-btn" class="danger">Close</button>
+      </div>
+
+      <div id="status-bar" class="status-bar"></div>
+    </div>
+
+    <script src="./ui.js"></script>
+  </body>
+</html>
